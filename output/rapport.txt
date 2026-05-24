@@ -1,0 +1,44 @@
+=======================================================
+       RAPPORT D'ÉVALUATION - CLASSIFICATION MNIST      
+=======================================================
+Date : Sun May 24 18:37:08 CET 2026
+Dataset : MNIST (chiffres 3 et 5)
+Échantillons totaux : 800 | Entraînement : 600 | Test : 200
+
+-------------------------------------------------------
+  MODÈLE 1 : NAIVE BAYES
+-------------------------------------------------------
+  Précision globale      : 92,00 %
+  Erreur globale         : 8,00 %
+  Kappa                  : 0,8396
+  F-Mesure (trois)       : 0,9140
+  F-Mesure (cinq)        : 0,9252
+
+  Matrice de confusion :
+=== Confusion Matrix ===
+
+  a  b   <-- classified as
+ 85  3 |  a = trois
+ 13 99 |  b = cinq
+
+-------------------------------------------------------
+  MODÈLE 2 : RANDOM FOREST (100 arbres)
+-------------------------------------------------------
+  Précision globale      : 98,00 %
+  Erreur globale         : 2,00 %
+  Kappa                  : 0,9595
+  F-Mesure (trois)       : 0,9775
+  F-Mesure (cinq)        : 0,9820
+
+  Matrice de confusion :
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+  87   1 |   a = trois
+   3 109 |   b = cinq
+
+=======================================================
+  CONCLUSION
+=======================================================
+  Random Forest est plus précis (98,00% vs 92,00%)
+=======================================================
